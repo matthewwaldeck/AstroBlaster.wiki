@@ -13,7 +13,7 @@ The first few versions of the logo we solid, and I liked the neon aesthetic that
 ![AstroBlaster_v3](https://github.com/Gediren/AstroBlaster/assets/8987013/3c62e5c9-5b90-4d92-8e3d-08811c40ab13)
 
 # Refining the Raw Materials
-Once I had nailed down a bit of a theme, I refined my keywords a little and started getting somewhere really clean. I did end up ditching the text under the logo, as I wanted it to remain clean and uncomplicated.
+Once I had nailed down a bit of a theme, and found some colours I wanted to continue with, I refined my keywords a little and started getting somewhere really clean. I did end up asking it to ditch the text under the logo, as I think it over complicated the icon.
 
 ### Version 4
 ![AstroBlaster_v4](https://github.com/Gediren/AstroBlaster/assets/8987013/6ac17681-00b4-4a6e-907b-b434c37da96b)
