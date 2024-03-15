@@ -21,11 +21,16 @@ Once I had nailed down a bit of a theme, I refined my keywords a little and star
 ### Version 5
 ![AstroBlaster_v5](https://github.com/Gediren/AstroBlaster/assets/8987013/585dea89-7fbd-46be-baa9-97b94ad4c29f)
 
-# The Logo™
-After about an hour of switching up keywords and regenerating, I finally came up with what I believe will be the final logo for this game. It may get updated or refined in the future, but please allow me to present the logo I have landed on for the foreseeable future, 
-
-### Version 6 - Final Form
+### Version 6
 ![AstroBlaster_v6](https://github.com/Gediren/AstroBlaster/assets/8987013/f6778b46-8da1-4ef7-8edf-b4ffded525fc)
-<p>This still feels like a logo that could be on the side of an arcade cabinet, but with a very modernized and sharp style that is exactly what I wanted. I was very impressed with so many of the designs that I got from this tool, it's come a long way in the last year. I am really in love with this logo, and I hope you all like it as much as I do.</p>
+
+# The Logo...
+After version 6 I thought I had found the best I could from Designer, ad was mostly happy with what I had found. But the next day I took another look and found that they have a different page dedicated to creating branding. I thought I'd give it a try before committing to version 6, and I do not regret it. I'm not sure if this is using a different algorithm with different priorities but it immediately gave me exactly what I was looking for.
+
+### Version 7 - Final Form.
+![AstroBlaster_v7](https://github.com/Gediren/AstroBlaster/assets/8987013/ea4e2287-8569-4e4b-bb15-286f996907f4)
+
+<p>This still feels like a logo that could be on the side of an arcade cabinet. It looks exciting and like things are happening, it looks like this ship is on the run... This is the logo of a game I want to play. And while this is just an educational project for fun, I still want to put it together like someone might actually play it someday.</p>
+<br>
 <p>As of version 1.2.0, this will be the official logo for AstroBlaster.</p>
 Matt
